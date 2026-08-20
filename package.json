@@ -1,0 +1,9 @@
+{
+  "name": "payroll-file-generator",
+  "version": "1.0.0",
+  "description": "نظام توليد ملفات الرواتب - الراجحي",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "start": "npx serve ."
+  }
+}
